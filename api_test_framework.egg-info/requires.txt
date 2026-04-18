@@ -1,0 +1,14 @@
+allure-pytest
+langchain
+langchain-core
+langchain-openai
+pydantic
+pydantic-settings
+pytest
+pytest-html
+pytest-xdist
+pyyaml
+requests
+
+[dev]
+ruff
